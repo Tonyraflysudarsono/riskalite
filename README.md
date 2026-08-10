@@ -1,17 +1,51 @@
-# riskala_lite2
+# RISKALA Lite
 
-A new Flutter project.
+An early-stage Flutter UI prototype for the **RISKALA Lite** application concept.
 
-## Getting Started
+## Current Scope
 
-This project is a starting point for a Flutter application.
+The repository currently focuses on the initial mobile interface, including:
 
-A few resources to get you started if this is your first Flutter project:
+- Welcome screen
+- RISKALA Lite branding
+- NIP input
+- Password input with visibility toggle
+- Login loading state
+- Flutter Material UI styling
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Tech Stack
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter
+- Dart
+- Material UI
+
+## Project Structure
+
+```text
+lib/
+  main.dart
+  pages/
+    welcome_page.dart
+    login_page.dart
+```
+
+## Run Locally
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Current Status
+
+**Prototype / work in progress.**
+
+Authentication is not yet connected to a backend and the current login handler only demonstrates UI/loading behaviour. This repository is kept as a learning and interface-prototyping project.
+
+## Planned Next Steps
+
+- Connect authentication to a real backend or API
+- Add form validation and error states
+- Implement post-login navigation
+- Add tests for the login flow
+- Expand the application beyond the initial welcome/login screens
